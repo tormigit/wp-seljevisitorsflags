@@ -703,7 +703,6 @@ function seljev_render_settings_page(): void
     echo '<li><span class="svf-sidebar-section-heading">' . esc_html__('Other software', 'seljevisitorsflags') . '</span></li>';
     echo '<li><a href="' . esc_url('https://play.google.com/store/apps/details?id=no.league4friends.app') . '" target="_blank" rel="noopener noreferrer">' . esc_html__('Leagues 4 Friends - Run any league or tournament with your friends or foes', 'seljevisitorsflags') . '</a></li>';
     echo '<li><a href="' . esc_url('https://stimeflow.org') . '" target="_blank" rel="noopener noreferrer">' . esc_html__('sTimeFlow - timeline builder', 'seljevisitorsflags') . '</a></li>';
-    echo '<li><a href="' . esc_url('https://skrivline.com') . '" target="_blank" rel="noopener noreferrer">' . esc_html__('skrivline - your notetaking app', 'seljevisitorsflags') . '</a></li>';
 
     echo '<li><span class="svf-sidebar-section-heading">' . esc_html__('Contact', 'seljevisitorsflags') . '</span></li>';
     echo '<li><a href="' . esc_url('https://discord.gg/CAdgskTt6Q') . '" target="_blank" rel="noopener noreferrer">' . esc_html__('Discord', 'seljevisitorsflags') . '</a></li>';

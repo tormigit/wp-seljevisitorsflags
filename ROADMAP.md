@@ -8,6 +8,7 @@ Repo: https://github.com/tormigit/seljevisitorsflags
 Prod: https://wordpress.org/plugins/seljevisitorsflags/
 
 ## Now
+- [ ] Release 1.1.3 on WordPress.org: push to GitHub, copy to SVN trunk, tag 1.1.3 (built and committed locally; tested up to WP 7.2, MIT, Buy Me a Coffee, Skrivline link removed)
 
 ## Next
 
