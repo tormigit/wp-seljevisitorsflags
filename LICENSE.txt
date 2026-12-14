@@ -1,5 +1,3 @@
-seljeVisitorsFlags
-
 MIT License
 
 Copyright (c) Seljenes Konsult (seljeSoft) - https://seljenes.no
