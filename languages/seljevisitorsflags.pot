@@ -1,0 +1,456 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeVisitorsFlags 1.1.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-01 19:56+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: seljevisitorsflags\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_x;_ex;_n;_nx;esc_html__;esc_html_e;esc_html_x;esc_attr__;esc_attr_e;esc_attr_x\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: includes/admin-settings.php:14 includes/admin-settings.php:15
+#: includes/admin-settings.php:85
+msgid "seljeVisitorsFlags"
+msgstr ""
+
+#: includes/admin-settings.php:43 includes/admin-settings.php:407
+msgid "Remove"
+msgstr ""
+
+#: includes/admin-settings.php:86
+msgid "Configure country flags, defaults, and shortcode usage."
+msgstr ""
+
+#: includes/admin-settings.php:90
+msgid "Donate"
+msgstr ""
+
+#: includes/admin-settings.php:95
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin-settings.php:103 includes/admin-settings.php:117
+msgid "Countries"
+msgstr ""
+
+#: includes/admin-settings.php:104 includes/admin-settings.php:333
+msgid "Defaults"
+msgstr ""
+
+#: includes/admin-settings.php:105 includes/admin-settings.php:147
+msgid "Shortcode"
+msgstr ""
+
+#: includes/admin-settings.php:106 includes/admin-settings.php:301
+msgid "Preview"
+msgstr ""
+
+#: includes/admin-settings.php:122
+msgid "All countries"
+msgstr ""
+
+#: includes/admin-settings.php:123
+msgid "Search..."
+msgstr ""
+
+#: includes/admin-settings.php:132
+msgid "Selected countries"
+msgstr ""
+
+#: includes/admin-settings.php:133
+msgid "Drag to reorder."
+msgstr ""
+
+#: includes/admin-settings.php:152
+msgid "Use saved selection"
+msgstr ""
+
+#: includes/admin-settings.php:157
+msgid "Use current selection explicitly"
+msgstr ""
+
+#: includes/admin-settings.php:161
+msgid "Select and save countries to generate this shortcode."
+msgstr ""
+
+#: includes/admin-settings.php:169
+msgid "Display defaults"
+msgstr ""
+
+#: includes/admin-settings.php:174
+msgid "Flag size (px)"
+msgstr ""
+
+#: includes/admin-settings.php:179
+msgid "Flag source"
+msgstr ""
+
+#: includes/admin-settings.php:182
+msgid "FlagCDN (SVG)"
+msgstr ""
+
+#: includes/admin-settings.php:183
+msgid "User flags folder"
+msgstr ""
+
+#: includes/admin-settings.php:185
+msgid "User flags folder path:"
+msgstr ""
+
+#: includes/admin-settings.php:190
+msgid "Display mode"
+msgstr ""
+
+#: includes/admin-settings.php:193
+msgid "Show all flags"
+msgstr ""
+
+#: includes/admin-settings.php:194
+msgid "Continuous scroller"
+msgstr ""
+
+#: includes/admin-settings.php:202
+msgid "Continuous scroller settings"
+msgstr ""
+
+#: includes/admin-settings.php:206
+msgid "Scroller direction"
+msgstr ""
+
+#: includes/admin-settings.php:209
+msgid "Right to left"
+msgstr ""
+
+#: includes/admin-settings.php:210
+msgid "Left to right"
+msgstr ""
+
+#: includes/admin-settings.php:216
+msgid "Scroller speed (seconds per loop)"
+msgstr ""
+
+#: includes/admin-settings.php:221
+msgid "Layout"
+msgstr ""
+
+#: includes/admin-settings.php:224
+msgid "Row"
+msgstr ""
+
+#: includes/admin-settings.php:225
+msgid "Grid"
+msgstr ""
+
+#: includes/admin-settings.php:231
+msgid "Grid columns"
+msgstr ""
+
+#: includes/admin-settings.php:236
+msgid "Gap (px)"
+msgstr ""
+
+#: includes/admin-settings.php:241
+msgid "Alignment"
+msgstr ""
+
+#: includes/admin-settings.php:244
+msgid "Left"
+msgstr ""
+
+#: includes/admin-settings.php:245
+msgid "Center"
+msgstr ""
+
+#: includes/admin-settings.php:246
+msgid "Right"
+msgstr ""
+
+#: includes/admin-settings.php:252
+msgid "Names"
+msgstr ""
+
+#: includes/admin-settings.php:255 includes/admin-settings.php:570
+msgid "None"
+msgstr ""
+
+#: includes/admin-settings.php:256
+msgid "Tooltip"
+msgstr ""
+
+#: includes/admin-settings.php:257
+msgid "Caption"
+msgstr ""
+
+#: includes/admin-settings.php:263 includes/admin-settings.php:267
+msgid "Entrance animation"
+msgstr ""
+
+#: includes/admin-settings.php:278
+msgid "Entrance duration (ms)"
+msgstr ""
+
+#: includes/admin-settings.php:283
+msgid "Entrance stagger (ms)"
+msgstr ""
+
+#: includes/admin-settings.php:288
+msgid "Entrance trigger"
+msgstr ""
+
+#: includes/admin-settings.php:291
+msgid "On scroll into view"
+msgstr ""
+
+#: includes/admin-settings.php:292
+msgid "On page load"
+msgstr ""
+
+#: includes/admin-settings.php:310
+msgid "Select countries to see a preview."
+msgstr ""
+
+#: includes/admin-settings.php:314
+msgid "Save Settings"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "— FROM THE DEVELOPER —"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Documentation"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Close"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Documentation file not found."
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Other plugins"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "seljeDrive - Document Library for OneDrive"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "seljeDrive - Document Library for Google Drive"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Other software"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "skrivline - your notetaking app"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "sTimeFlow - timeline builder"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Contact"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Discord"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Visit our vacation homes"
+msgstr ""
+
+#: includes/admin-settings.php
+msgid "Sansel Rental - vacation homes in Norway and Spain"
+msgstr ""
+
+#: includes/functions.php
+msgid "Width of each flag image in pixels. Applies to all display modes. Range: 8–256 px. Default: 48."
+msgstr ""
+
+#: includes/functions.php
+msgid "Where flag images are loaded from. FlagCDN SVG/PNG loads from flagcdn.com. Circle Flags are round-style SVGs. User flags folder uses your own uploaded images."
+msgstr ""
+
+#: includes/functions.php
+msgid "Static shows all selected flags at once in a grid or row. Continuous scroller loops the flags past in an animated ticker."
+msgstr ""
+
+#: includes/functions.php
+msgid "The direction the flags move in the continuous scroller: left/right (horizontal) or up/down (vertical)."
+msgstr ""
+
+#: includes/functions.php
+msgid "How many seconds it takes for one full scroll loop. Lower = faster, higher = slower. Range: 5–120 s. Default: 20."
+msgstr ""
+
+#: includes/functions.php
+msgid "Fades the flags near the left and right edges of the scroller for a smooth, polished appearance."
+msgstr ""
+
+#: includes/functions.php
+msgid "Adds a gentle up-and-down bounce animation to each flag as it scrolls past in the ticker."
+msgstr ""
+
+#: includes/functions.php
+msgid "Row wraps flags into a horizontal line, breaking onto new lines if needed. Grid arranges flags in a fixed number of columns."
+msgstr ""
+
+#: includes/functions.php
+msgid "Number of columns when using Grid layout. Only applies to the Grid option. Range: 1–20. Default: 6."
+msgstr ""
+
+#: includes/functions.php
+msgid "Space between individual flags in pixels. Applies to all layouts. Range: 0–64 px. Default: 8."
+msgstr ""
+
+#: includes/functions.php
+msgid "How the flag group is aligned horizontally within its container: left, centered, or right."
+msgstr ""
+
+#: includes/functions.php
+msgid "None shows only flag images. Tooltip shows the country name on hover (also keyboard accessible). Caption shows the name as text below each flag."
+msgstr ""
+
+#: includes/functions.php
+msgid "Color used for captions and tooltip text. Follow theme inherits the color from surrounding page text. Custom lets you pick a specific color."
+msgstr ""
+
+#: includes/functions.php
+msgid "The specific color applied to captions and tooltip text when Custom color is selected above. Enter a hex color value."
+msgstr ""
+
+#: includes/functions.php
+msgid "The entrance animation played as each flag comes into view. Select None to disable entrance animations entirely."
+msgstr ""
+
+#: includes/functions.php
+msgid "How long each individual flag's entrance animation takes in milliseconds. Range: 0–5000 ms. Default: 400."
+msgstr ""
+
+#: includes/functions.php
+msgid "Extra delay between each successive flag's entrance animation, creating a wave effect. Set to 0 for all flags to animate simultaneously. Range: 0–2000 ms. Default: 50."
+msgstr ""
+
+#: includes/functions.php
+msgid "On scroll into view waits until the flags are visible in the viewport before animating — saves performance. On page load triggers the animation immediately when the page loads."
+msgstr ""
+
+#: includes/functions.php
+msgid "Choose whether to use the saved country selection from the Countries tab, or specify a custom comma-separated list of ISO 2-letter codes."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the default display mode for this specific shortcode. Leave as Default to use the saved setting."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the scroll direction for this shortcode. Only visible when Display mode is set to Continuous scroller."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the scroller speed for this shortcode. Lower = faster. Range: 5–120 s. Leave blank to use the saved default."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the edge fade setting for this shortcode. Fades flags near the scroller edges for a polished look."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the bounce animation setting for this shortcode. Adds a gentle up-and-down bounce to each flag while scrolling."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the flag size for this shortcode. Range: 8–256 px. Leave blank to use the saved default."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the space between flags for this shortcode. Range: 0–64 px. Leave blank to use the saved default."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the layout for this shortcode. Row wraps flags; Grid uses fixed columns. Only shown for static display mode."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the number of grid columns for this shortcode. Range: 1–20. Only applies to Grid layout."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the horizontal alignment of flags for this shortcode: left, centered, or right."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override how country names are displayed for this shortcode: hidden, as hover tooltips, or as captions below each flag."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the entrance animation style for this shortcode. Only applies in static display mode."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the entrance animation duration for this shortcode. Range: 0–5000 ms. Leave blank to use the saved default."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override the stagger delay for this shortcode. Extra delay between each flag's animation creating a wave effect. Range: 0–2000 ms."
+msgstr ""
+
+#: includes/functions.php
+msgid "Override when the entrance animation fires for this shortcode. On scroll = animate when visible. On page load = animate immediately."
+msgstr ""
+
+#: includes/admin-settings.php:416
+msgid "Forbidden"
+msgstr ""
+
+#: includes/admin-settings.php:420
+msgid "Invalid nonce"
+msgstr ""
+
+#: includes/admin-settings.php:571
+msgid "Fade in"
+msgstr ""
+
+#: includes/admin-settings.php:572
+msgid "Fly in from left"
+msgstr ""
+
+#: includes/admin-settings.php:573
+msgid "Fly in from right"
+msgstr ""
+
+#: includes/admin-settings.php:574
+msgid "Fly in from bottom"
+msgstr ""
+
+#: includes/admin-settings.php:575
+msgid "Fly in from top"
+msgstr ""
+
+#: includes/admin-settings.php:576
+msgid "Zoom in"
+msgstr ""
+
+#: includes/shortcodes.php:207
+#, php-format
+msgid "Flag of %s"
+msgstr ""
+
+#: selje-visitors-flags.php:42
+msgid "Settings"
+msgstr ""
